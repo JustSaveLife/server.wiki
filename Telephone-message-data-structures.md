@@ -30,3 +30,19 @@
 }
 
 ## Response
+{
+  resolved: boolean;
+  data?: {
+    solution: string;
+    hospitals: {
+      name: string;
+      address: string;
+      phone: string;
+      coordinates: {
+        lat: string,
+        long: string,
+      }
+    }
+  };
+  error?: string;
+}
