@@ -43,7 +43,7 @@
         lat: string,
         long: string,
       }
-    }
+    }[]
   };
   error?: string;
 }
