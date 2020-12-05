@@ -2,31 +2,32 @@
 
 ## Request
 {
-    age: number,
-    fullName: String,
-    weight: Number,
-    gender: String,
-    episodeTime: Date in ms,
-    symptompsDefinitionTime: Date in ms,
-    symptomps: {
-        mozok: {
-            speech: Number,
-            eyeDeviation: Number,
-            denielOfHalfOfBody: Number,
-            face: Number,
-            upperLimb: Number,
-            lowerLimb: Number
-        },
-        glazgowScale: Number
+{
+  age: number;
+  fullName: string;
+  weight: number;
+  gender: string;
+  episodeTimeMs: Date;
+  symptomsDefinitionTimeMs: Date;
+  symptoms: {
+    mozok: {
+      speech: number,
+      eyeDeviation: number,
+      danielOfHalfOfBody: number,
+      face: number,
+      upperLimb: number,
+      lowerLimb: number
     },
-    pathologies: String[],
-    measurements: {
-        arterialPressure: String,
-        sugarLevel: Number,
-        temperature: Number,
-        ekg: String
-    },
-    medicines: String[]
+    glazgowScale: number
+  };
+  pathologies: string[];
+  measurements: {
+    arterialPressure: string,
+    sugarLevel: number,
+    temperature: number,
+    ekg: string
+  };
+  medicines: string[];
 }
 
 ## Response
